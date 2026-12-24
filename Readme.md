@@ -6,7 +6,7 @@
 
 ---
 
-<p   align="center">
+<p align="center">
   ⚓ Flagship Works
 </p>
 
@@ -24,6 +24,26 @@
 <p align="center">
   <code>Stack: Next.js 14 · Supabase (PostgreSQL RLS) · Redis · LiveKit WebRTC</code> &nbsp;·&nbsp;
   <code><a href="https://github.com/Nikhil-Vzo/Othrhalff">View Repository ↗</a></code>
+</p>
+
+<br/>
+
+#### 💜 [Perch](https://github.com/Nikhil-Vzo/perch) — *Zero-Bloat 3D VRM Anime Companion for Android*
+> **Live Release `v3.8`** · 56-bone `P3D2` rig (all 30 articulated fingers) · Pure Java + OpenGL ES 2.0 · Smooth on **2 GB RAM** phones with zero native `.so` bloat.
+> *Seamless peeking top bar · Live 2-character hot-swap · Custom 3D keyboard typing hands · 5-vowel lip-sync · `0.0%` idle CPU · `18,089` offline unit tests.*
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/Nikhil-Vzo/perch">
+    <img src="https://raw.githubusercontent.com/Nikhil-Vzo/perch/main/docs/images/hero-showcase.png" width="100%" alt="Perch: Living 3D VRM companion for Android on 2 GB RAM" />
+  </a>
+</p>
+
+<p align="center">
+  <code>Stack: Pure Java · OpenGL ES 2.0 · VRM · WallpaperService · Zero INTERNET</code> &nbsp;·&nbsp;
+  <code><a href="https://github.com/Nikhil-Vzo/perch">View Repository ↗</a></code> &nbsp;·&nbsp;
+  <code><a href="https://github.com/Nikhil-Vzo/perch/releases/latest">Download v3.8 APK ↗</a></code>
 </p>
 
 <br/>
@@ -47,12 +67,14 @@
 
 ---
 
-### 🛠️ Shipped Production Systems
+### 🛠️ Shipped Production Systems (Pinned & Top-Ranked)
 
-| Platform | Context | Focus |
-|:---|:---|:---|
-| **[TEDx AUC Engine](https://github.com/Nikhil-Vzo/TedX_Auc)** | Official Event & Ticketing Platform | Autonomous ticketing pipeline with dynamic seating state machines and cryptographic QR validation. |
-| **[FairWater SCADA](https://github.com/Nikhil-Vzo/FairWater_Scada-Management)** | IIIT Raipur "HackaSoul" | Real-time municipal water telemetry monitoring designed for degraded, high-latency network conditions. |
+| Platform | Stack | Stars | Context & Focus |
+|:---|:---|:---:|:---|
+| **[FairWater SCADA](https://github.com/Nikhil-Vzo/FairWater_Scada-Management)** | TypeScript | 2 | IIIT Raipur "HackaSoul" — real-time municipal water telemetry monitoring built for degraded, high-latency networks. |
+| **[Tech-fest (Amispark x Rahasya)](https://github.com/Nikhil-Vzo/Tech-fest)** | TypeScript | 2 | Official web application for Amispark x Rahasya campus festival. |
+| **[TEDx AUC Engine](https://github.com/Nikhil-Vzo/TedX_Auc)** | TypeScript | 1 | Official event platform & autonomous ticketing engine for TEDx Amity University Chhattisgarh with dynamic seating and QR validation. |
+| **[Guidely](https://github.com/Nikhil-Vzo/Guidely)** | TypeScript | 1 · 1 fork | Pinned TypeScript project. |
 
 ---
 
